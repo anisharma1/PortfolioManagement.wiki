@@ -4,9 +4,7 @@ Here is a description of the folders in PortfolioManagement.
 
 -Analysis Tool Files - This folder contains all the .csv files required to run the analysis tool on Google Colab.
 
--Analysis Graphs - 
-
--Database - 
+-Database - This folder contains all the necessary .sql files required for the database.
 
 -Diagrams - 
 
@@ -16,10 +14,9 @@ Here is a description of the folders in PortfolioManagement.
 
 -users - This is an app (like PortfolioManagerHome) which handles the registration pages of the website. 
 
--csv_files - 
-
-
--Analysis.py - 
+-csv_files(others) - 
+ 
+-Analysis.py(others) - contains the python codes to evaluate analysis parameters and has a connection to the database
 
 -PortfolioManagement.ipynb - This is the analysis tool Google Colab notebook.
 
@@ -30,4 +27,6 @@ Here is a description of the folders in PortfolioManagement.
 -requirements.txt - 
 
 
+OTHERS folder
 
+-Analysis Graphs(others) - contains graphs related to NASDAQ analysis
