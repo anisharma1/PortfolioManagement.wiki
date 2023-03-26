@@ -14,17 +14,17 @@ Here is a description of the folders in PortfolioManagement.
 
 -PortfolioManagement.ipynb - This is the analysis tool Google Colab notebook.
 
--gen_models.py - 
-
--manage.py - 
+-manage.py - This python files helps in running the commands.
 
 -requirements.txt - This is the file which is required to install dependencies of the project.
 
 
 OTHERS folder
 
--Analysis Graphs(others) - contains graphs related to NASDAQ analysis
+-Analysis Graphs(others) - This folder contains graphs related to NASDAQ analysis
 
 -Diagrams(others) - This folder contains the UML class diagram and component diagram.
 
--Analysis.py(others) - contains the python codes to evaluate analysis parameters and has a connection to the database
+-Analysis.py(others) - This file contains the python codes to evaluate analysis parameters and has a connection to the database
+
+-gen_models.py(others) - This python file was used to generate models.
